@@ -1,0 +1,17 @@
+{
+  "name": "requirements-engine",
+  "version": "1.0.0",
+  "description": "> **一站式需求管理工具：** 从原始需求输入（PDF/Excel/Word/访谈记录）到完整需求交付物（PRD/BRD/SRS/用户故事/追溯矩阵）的本地化解决方案。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "docx": "^9.7.1",
+    "xlsx": "^0.18.5"
+  }
+}
